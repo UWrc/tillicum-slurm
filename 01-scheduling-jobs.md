@@ -31,7 +31,7 @@ All Tillicum compute nodes have 8 NVIDIA H200 GPUs (141 GB each) and are provisi
 | **long**        | by request | details TBA      | details TBA          | Extended runs upon approval           |
 | **wide**        | by request | details TBA      | details TBA          | Distributed multi-node jobs           |
 
-> 💡 **TIP:** You must request **at least 1 GPU**. *CPU-only jobs are not allowed on Tillicum.*
+> 💡 **TIP:** You must request **at least 1 GPU**. CPU-only jobs are permitted and billed at a rate multiplier of 0.016 (approximately $0.02 per CPU hour).
 
 ## Job Cost Estimates
 
@@ -41,7 +41,7 @@ Tillicum provides usage-based billing:
 >
 > ***GPU Hours*** = Elapsed Time × ***N*** GPUs
 > 
-> **Rate: $0.90 per GPU-hour**
+> For the current rate, see [Pay-as-you-go by the GPU hour](https://hyak.uw.edu/docs/systems/tillicum/get-started#pay-as-you-go-by-the-gpu-hour).
 > 
 > Billing is processed monthly through UW-IT’s ITBill system. The billing cycle closes at the end of day on the **25th** of each month.
 > 
@@ -56,7 +56,7 @@ salloc:     GPUs: 1
 salloc:     CPUs: 1
 salloc:     MEM: 200 GB
 salloc:     TIME: 1.00 hrs
-salloc: *** COST: $0.90 (Est.)
+salloc: *** COST: $1.23 (Est.)
 ```
 
 The estimated cost is based on the full requested runtime. This will help you understand the maximum charge for each job.
