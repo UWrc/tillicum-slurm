@@ -56,7 +56,7 @@ Load Conda module with:
 module load conda
 ```
 
-You can explore available softwares with `module avail` or `module spider`. See [Software Environment on Tillicum](https://hyak.uw.edu/docs/tillicum/environment) for more details on how modules are managed on Tillicum.
+You can explore available softwares with `module avail` or `module spider`. See [Software Environment on Tillicum](https://hyak.uw.edu/docs/guides/software/modules) for more details on how modules are managed on Tillicum.
 
 Activate Conda base environment
 
